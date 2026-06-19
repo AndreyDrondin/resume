@@ -1,0 +1,169 @@
+%-------------------------
+% Resume in LaTeX
+% Based on: https://github.com/jakeryang/resume (MIT License)
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{array}
+\usepackage{fontawesome}
+\usepackage[T1]{fontenc}
+
+% light-grey
+\definecolor{light-grey}{gray}{0.83}
+\definecolor{dark-grey}{gray}{0.3}
+\definecolor{text-grey}{gray}{.08}
+
+\renewcommand*\familydefault{\sfdefault}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{0in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat {\section}{
+    \bfseries \vspace{2pt} \raggedright \large
+}{}{0em}{}[\color{light-grey} {\titlerule[2pt]} \vspace{-4pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-1pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\color{dark-grey}\small #2}\vspace{1pt}\\
+      \textit{#3} & {\color{dark-grey} \small #4}\\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=-2pt, topsep=2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-6pt}}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\color{text-grey}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge Andrey Drondin} \\ \vspace{4pt}
+    \normalsize Frontend Developer (Vue, React, TypeScript) \\ \vspace{5pt}
+    \small \faPhone \hspace{2pt}\texttt{+7 937 795 0343} \hspace{1pt} $|$
+    \hspace{1pt} \faEnvelope \hspace{2pt} \texttt{a\_drondin@inbox.ru} \hspace{1pt} $|$
+    \hspace{1pt} \textbf{TG:} \texttt{@Daft63} \hspace{1pt} $|$
+    \hspace{1pt} \faMapMarker \hspace{2pt}\texttt{Moscow, Russia (open to remote)}
+    \\ \vspace{-3pt}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{SUMMARY}
+\small{4+ years of commercial frontend development experience, currently building the UI for a BNPL banking
+product at OTP Bank. Strong background in both Vue (Vue2/Vue3, Nuxt) and React (Redux, Next.js) ecosystems
+with TypeScript, owning features end-to-end from Figma handoff to code review and test coverage.}
+
+%-----------EXPERIENCE-----------
+\section{EXPERIENCE}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {OTP Bank}{Jan 2024 -- Present}
+      {Frontend Developer (Vue2, Vue3, TS)}{Moscow, Russia}
+      \resumeItemListStart
+        \resumeItem{Develop the UI of a \textbf{BNPL (Buy Now, Pay Later) application} used by retail customers}
+        \resumeItem{Participate in \textbf{code review} to maintain code quality across the team}
+        \resumeItem{Collaborate closely with designers, implementing interfaces from \textbf{Figma} mockups}
+        \resumeItem{Cover code with \textbf{unit and component tests} using Vitest}
+        \resumeItem{\textbf{Stack}: TypeScript, Vue3/Nuxt3, Vue2, Vuex/Pinia, Vitest}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {VetTech LLC}{May 2023 -- Dec 2023}
+      {Frontend Developer (Vue2, Vue3, TS)}{Moscow, Russia}
+      \resumeItemListStart
+        \resumeItem{Built the UI for an \textbf{ERP system for veterinary clinics}, a \textbf{CMS for a detailing studio}, and an \textbf{internal HR portal}}
+        \resumeItem{Covered code with tests and participated in code review}
+        \resumeItem{Implemented designs from Figma in a B2B commercial web-application context}
+        \resumeItem{\textbf{Stack}: TypeScript, Vue3/Nuxt3, Vue2/Nuxt2, Vuex/Pinia, Strapi, Storybook, Vitest, Element-UI}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {KSK Trade LLC}{Nov 2022 -- May 2023}
+      {Frontend Developer (React, Redux, TS)}{Moscow, Russia}
+      \resumeItemListStart
+        \resumeItem{Developed the UI of a \textbf{medical portal} in a commercial B2B web-application}
+        \resumeItem{Worked closely with analysts, designers, and backend developers to ship features}
+        \resumeItem{Developed and maintained a shared \textbf{component library}}
+        \resumeItem{Participated in code review and implemented designs from Figma}
+        \resumeItem{\textbf{Stack}: TypeScript, Next.js, React, Redux/Toolkit, Jest, Formik}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Rosatom (State Atomic Energy Corporation)}{Feb 2022 -- Nov 2022}
+      {Frontend Developer (React, Redux)}{Russia}
+      \resumeItemListStart
+        \resumeItem{Built the frontend of applications for \textbf{data analysis and visualization}}
+        \resumeItem{Developed and maintained a shared component library}
+        \resumeItem{Participated in code review; worked with React-Bootstrap, Bootstrap, and MUI}
+        \resumeItem{Implemented designs from Figma}
+        \resumeItem{\textbf{Stack}: HTML/CSS, TypeScript, React, Redux/Toolkit, Git, React-Bootstrap, Bootstrap}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {HSE University (National Research University Higher School of Economics)}{Expected 2029}
+      {Faculty of Computer Science -- Computer Science and Data Analysis}{Moscow, Russia}
+
+    \resumeSubheading
+      {Samara State Technical University}{2012}
+      {Faculty of Chemical Technology -- Automation of Technological Processes and Production}{Samara, Russia}
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{SKILLS}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{Languages}    {: Russian (Native), English (B1 / Intermediate)}\vspace{2pt} \\
+     \textbf{Frontend}     {: HTML, CSS, SCSS, BEM, JavaScript, TypeScript, Vue2, Vue3, Vuex, Pinia, Nuxt2/3, React, Redux/Toolkit, Next.js}\vspace{2pt} \\
+     \textbf{Testing}      {: Vitest, Jest}\vspace{2pt} \\
+     \textbf{Tools \& Other} {: Git, GitLab, Docker, Figma, Strapi, Storybook, REST API, Jira, Bitrix, Swagger, VSCode, WebStorm}
+    }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}

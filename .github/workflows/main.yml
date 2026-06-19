@@ -1,0 +1,32 @@
+name: Build resume PDF
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build Docker image and compile the resume
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build the resume image from Dockerfile
+        run: docker build --tag resume-builder -f Dockerfile .
+
+      - name: Run the container (compiles CV/main.tex -> CV/main.pdf)
+        run: docker run --name resume-container resume-builder
+
+      - name: Copy the compiled PDF out of the container
+        run: docker cp resume-container:/resume/CV/main.pdf ./resume.pdf
+
+      - name: Upload the PDF as a build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: resume
+          path: resume.pdf
